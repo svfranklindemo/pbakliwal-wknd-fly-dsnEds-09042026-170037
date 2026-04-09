@@ -1,14 +1,14 @@
 {
   "mappings": [
-    "/content/luma-site/language-masters/en:/",
-    "/content/luma-site/language-masters/en/:/en/",
-    "/content/luma-site/configuration:/.helix/config.json",
-    "/content/luma-site/metadata:/metadata.json",
-    "/content/luma-site/redirects:/redirects.json",
-    "/content/luma-site/placeholders:/placeholders.json"
+    "/content/pbakliwal/test-proj/language-masters/en:/",
+    "/content/pbakliwal/test-proj/language-masters/en/:/en/",
+    "/content/pbakliwal/test-proj/configuration:/.helix/config.json",
+    "/content/pbakliwal/test-proj/metadata:/metadata.json",
+    "/content/pbakliwal/test-proj/redirects:/redirects.json",
+    "/content/pbakliwal/test-proj/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/luma-site/",
-    "/content/dam/luma-site/"
+    "/content/pbakliwal/test-proj/",
+    "/content/dam/pbakliwal/test-proj/"
   ]
 }
